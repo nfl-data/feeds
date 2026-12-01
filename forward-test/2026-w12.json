@@ -193489,6 +193489,318 @@
    "at": 1795965281475,
    "kickoff": 1795975200000,
    "overrides": []
+  },
+  "401873094|4685350|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873094|4685350|rushYds",
+   "player": "Trevor Etienne",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 12
+   },
+   "team": "CAR",
+   "opp": "TB",
+   "opponentFactor": 0.95,
+   "projection": 11.06,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.67,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6826744476988049,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.13,
+   "eligibilityWeight": 0.566,
+   "propEligible": false,
+   "interval50": [
+    3.3,
+    15.64
+   ],
+   "interval80": [
+    -8.85,
+    34.79
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "8a550aa",
+   "at": 1796087645510,
+   "kickoff": 1796087700000,
+   "overrides": []
+  },
+  "401873094|4685350|rushYds|yardage-scale-v2": {
+   "prop": "401873094|4685350|rushYds",
+   "player": "Trevor Etienne",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 12
+   },
+   "team": "CAR",
+   "opp": "TB",
+   "opponentFactor": 0.95,
+   "projection": 11.06,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.18,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.570212237304915,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.13,
+   "eligibilityWeight": 0.566,
+   "propEligible": false,
+   "interval50": [
+    0.41,
+    18.06
+   ],
+   "interval80": [
+    -8.46,
+    34.49
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "8a550aa",
+   "at": 1796087645510,
+   "kickoff": 1796087700000,
+   "overrides": []
+  },
+  "401873094|4685350|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873094|4685350|rushYds",
+   "player": "Trevor Etienne",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 12
+   },
+   "team": "CAR",
+   "opp": "TB",
+   "opponentFactor": 0.95,
+   "projection": 11.06,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.67,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6826744476988049,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.13,
+   "eligibilityWeight": 0.566,
+   "propEligible": false,
+   "interval50": [
+    3.3,
+    15.64
+   ],
+   "interval80": [
+    -8.85,
+    34.79
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "8a550aa",
+   "at": 1796087645510,
+   "kickoff": 1796087700000,
+   "overrides": []
+  },
+  "401873094|4685350|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873094|4685350|rushYds",
+   "player": "Trevor Etienne",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 12
+   },
+   "team": "CAR",
+   "opp": "TB",
+   "opponentFactor": 0.95,
+   "projection": 11.06,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.4,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6555544689594253,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.13,
+   "eligibilityWeight": 0.566,
+   "propEligible": false,
+   "interval50": [
+    3.37,
+    18.75
+   ],
+   "interval80": [
+    -3.55,
+    25.67
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "8a550aa",
+   "at": 1796087645510,
+   "kickoff": 1796087700000,
+   "overrides": []
+  },
+  "401873094|4685350|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873094|4685350|rushYds",
+   "player": "Trevor Etienne",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 12
+   },
+   "team": "CAR",
+   "opp": "TB",
+   "opponentFactor": 0.95,
+   "projection": 11.06,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.48,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6826744476988049,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.13,
+   "eligibilityWeight": 0.566,
+   "propEligible": false,
+   "interval50": [
+    3.3,
+    15.64
+   ],
+   "interval80": [
+    -8.85,
+    34.79
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "8a550aa",
+   "at": 1796087645510,
+   "kickoff": 1796087700000,
+   "overrides": []
+  },
+  "401873094|4685350|rushYds|pool-share-v2": {
+   "prop": "401873094|4685350|rushYds",
+   "player": "Trevor Etienne",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 12
+   },
+   "team": "CAR",
+   "opp": "TB",
+   "opponentFactor": 0.95,
+   "projection": 12.26,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.75,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7070690152245923,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.13,
+   "eligibilityWeight": 0.566,
+   "propEligible": false,
+   "interval50": [
+    4.49,
+    16.83
+   ],
+   "interval80": [
+    -7.66,
+    35.98
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "8a550aa",
+   "at": 1796087645510,
+   "kickoff": 1796087700000,
+   "overrides": []
   }
  },
  "checks": [
@@ -193699,6 +194011,13 @@
    1796026021263,
    853,
    0,
+   0,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1796087645510,
+   854,
+   6,
    0,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
