@@ -156293,6 +156293,1849 @@
    "at": 1796451690796,
    "kickoff": 1796606400000,
    "overrides": []
+  },
+  "401873100|4362619|recYds|usage-efficiency-v1.4": {
+   "prop": "401873100|4362619|recYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 4.81,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.26,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4364495073787379,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.81,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -7.68,
+    15.78
+   ],
+   "interval80": [
+    -19.16,
+    36.06
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|recYds|yardage-scale-v2": {
+   "prop": "401873100|4362619|recYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 4.81,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.26,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4364495073787379,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.81,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -7.68,
+    15.78
+   ],
+   "interval80": [
+    -19.16,
+    36.06
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873100|4362619|recYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 4.81,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.26,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4364495073787379,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.81,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -7.68,
+    15.78
+   ],
+   "interval80": [
+    -19.16,
+    36.06
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873100|4362619|recYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 4.81,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.02,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5072819512812012,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.81,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -6.66,
+    16.28
+   ],
+   "interval80": [
+    -16.98,
+    26.6
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873100|4362619|recYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 4.81,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0,
+   "guardReason": null,
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4364495073787379,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.81,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -7.68,
+    15.78
+   ],
+   "interval80": [
+    -19.16,
+    36.06
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rec|usage-efficiency-v1.4": {
+   "prop": "401873100|4362619|rec",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 0.99,
+   "projection": 0.53,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.24,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.40573582306074163,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rec|yardage-scale-v2": {
+   "prop": "401873100|4362619|rec",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 0.99,
+   "projection": 0.53,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.24,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.40573582306074163,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873100|4362619|rec",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 0.99,
+   "projection": 0.53,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.18,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4542993512450114,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873100|4362619|rec",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 0.99,
+   "projection": 0.53,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.24,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.40573582306074163,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873100|4362619|rec",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 0.99,
+   "projection": 0.53,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.24,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.40573582306074163,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873100|4362619|rushRecYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 55.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 41.61,
+   "typicalError": 19,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.73,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rushRecYds|yardage-scale-v2": {
+   "prop": "401873100|4362619|rushRecYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 55.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 41.61,
+   "typicalError": 19,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.73,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873100|4362619|rushRecYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 55.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 41.61,
+   "typicalError": 19,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.73,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873100|4362619|rushRecYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 55.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 41.61,
+   "typicalError": 19,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.73,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873100|4362619|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873100|4362619|rushRecYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 55.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "JAX",
+   "opp": "CHI",
+   "opponentFactor": 1,
+   "projection": 41.61,
+   "typicalError": 19,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.73,
+   "guardReason": "12 carries last game, 6.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "12 carries last game, 6.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873102|4697815|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873102|4697815|rushYds",
+   "player": "Rachaad White",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "WAS",
+   "opp": "TEN",
+   "opponentFactor": 1.01,
+   "projection": 26.08,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.16,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8920625498623003,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.17,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    18.31,
+    30.65
+   ],
+   "interval80": [
+    6.16,
+    49.8
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873102|4697815|rushYds|yardage-scale-v2": {
+   "prop": "401873102|4697815|rushYds",
+   "player": "Rachaad White",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "WAS",
+   "opp": "TEN",
+   "opponentFactor": 1.01,
+   "projection": 26.08,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.74,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7707257438378564,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.17,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    8.65,
+    38.07
+   ],
+   "interval80": [
+    0.04,
+    57.49
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873102|4697815|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873102|4697815|rushYds",
+   "player": "Rachaad White",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "WAS",
+   "opp": "TEN",
+   "opponentFactor": 1.01,
+   "projection": 26.08,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.16,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8920625498623003,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.17,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    18.31,
+    30.65
+   ],
+   "interval80": [
+    6.16,
+    49.8
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873102|4697815|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873102|4697815|rushYds",
+   "player": "Rachaad White",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "WAS",
+   "opp": "TEN",
+   "opponentFactor": 1.01,
+   "projection": 26.08,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "unexplained",
+   "gapSd": 1.63,
+   "guardReason": "The market disagrees sharply and nothing in the data explains why — more likely a gap in our data than an edge.",
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9483991239122014,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.17,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    18.39,
+    33.77
+   ],
+   "interval80": [
+    11.47,
+    40.69
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873102|4697815|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873102|4697815|rushYds",
+   "player": "Rachaad White",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "WAS",
+   "opp": "TEN",
+   "opponentFactor": 1.01,
+   "projection": 26.08,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.24,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8920625498623003,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.17,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    18.31,
+    30.65
+   ],
+   "interval80": [
+    6.16,
+    49.8
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873102|4697815|rushYds|pool-share-v2": {
+   "prop": "401873102|4697815|rushYds",
+   "player": "Rachaad White",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "WAS",
+   "opp": "TEN",
+   "opponentFactor": 1.01,
+   "projection": 19.19,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.95,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8164636250022856,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.17,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    11.42,
+    23.76
+   ],
+   "interval80": [
+    -0.73,
+    42.91
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796580000000,
+   "overrides": []
+  },
+  "401873104|4569609|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873104|4569609|rushYds",
+   "player": "Evan Hull",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "ARI",
+   "opp": "PHI",
+   "opponentFactor": 0.99,
+   "projection": 6.36,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.49,
+   "guardReason": "Bam Knight is Out — he was seeing 6.7 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bam Knight is Out — he was seeing 6.7 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.31042512275375533,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.66,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.4,
+    10.93
+   ],
+   "interval80": [
+    -13.56,
+    30.08
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796591100000,
+   "overrides": []
+  },
+  "401873104|4569609|rushYds|yardage-scale-v2": {
+   "prop": "401873104|4569609|rushYds",
+   "player": "Evan Hull",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "ARI",
+   "opp": "PHI",
+   "opponentFactor": 0.99,
+   "projection": 6.36,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.49,
+   "guardReason": "Bam Knight is Out — he was seeing 6.7 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bam Knight is Out — he was seeing 6.7 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.31042512275375533,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.66,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.4,
+    10.93
+   ],
+   "interval80": [
+    -13.56,
+    30.08
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796591100000,
+   "overrides": []
+  },
+  "401873104|4569609|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873104|4569609|rushYds",
+   "player": "Evan Hull",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "ARI",
+   "opp": "PHI",
+   "opponentFactor": 0.99,
+   "projection": 6.36,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.49,
+   "guardReason": "Bam Knight is Out — he was seeing 6.7 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bam Knight is Out — he was seeing 6.7 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.31042512275375533,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.66,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.4,
+    10.93
+   ],
+   "interval80": [
+    -13.56,
+    30.08
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796591100000,
+   "overrides": []
+  },
+  "401873104|4569609|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873104|4569609|rushYds",
+   "player": "Evan Hull",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "ARI",
+   "opp": "PHI",
+   "opponentFactor": 0.99,
+   "projection": 6.36,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.1,
+   "guardReason": "Bam Knight is Out — he was seeing 6.7 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bam Knight is Out — he was seeing 6.7 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.46014564765458,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.66,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.33,
+    14.05
+   ],
+   "interval80": [
+    -8.25,
+    20.97
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796591100000,
+   "overrides": []
+  },
+  "401873104|4569609|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873104|4569609|rushYds",
+   "player": "Evan Hull",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "ARI",
+   "opp": "PHI",
+   "opponentFactor": 0.99,
+   "projection": 6.36,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.49,
+   "guardReason": "Bam Knight is Out — he was seeing 6.7 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bam Knight is Out — he was seeing 6.7 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.31042512275375533,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.66,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.4,
+    10.93
+   ],
+   "interval80": [
+    -13.56,
+    30.08
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796591100000,
+   "overrides": []
+  },
+  "401873104|4569609|rushYds|pool-share-v2": {
+   "prop": "401873104|4569609|rushYds",
+   "player": "Evan Hull",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "ARI",
+   "opp": "PHI",
+   "opponentFactor": 0.99,
+   "projection": 7.77,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.46,
+   "guardReason": "Bam Knight is Out — he was seeing 6.7 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bam Knight is Out — he was seeing 6.7 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4210805155119437,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.66,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    0,
+    12.34
+   ],
+   "interval80": [
+    -12.15,
+    31.49
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796591100000,
+   "overrides": []
+  },
+  "401873107|4431492|recYds|usage-efficiency-v1.4": {
+   "prop": "401873107|4431492|recYds",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 1,
+   "projection": 30.47,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.18,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9243741006361571,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.86,
+   "eligibilityWeight": 0.932,
+   "propEligible": false,
+   "interval50": [
+    17.98,
+    41.44
+   ],
+   "interval80": [
+    6.5,
+    61.72
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|recYds|yardage-scale-v2": {
+   "prop": "401873107|4431492|recYds",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 1,
+   "projection": 30.47,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.29,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9015774546848699,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.86,
+   "eligibilityWeight": 0.932,
+   "propEligible": false,
+   "interval50": [
+    13.08,
+    45.52
+   ],
+   "interval80": [
+    3.65,
+    63.95
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873107|4431492|recYds",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 1,
+   "projection": 30.47,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.18,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9243741006361571,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.86,
+   "eligibilityWeight": 0.932,
+   "propEligible": false,
+   "interval50": [
+    17.98,
+    41.44
+   ],
+   "interval80": [
+    6.5,
+    61.72
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873107|4431492|recYds",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 1,
+   "projection": 30.47,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "unexplained",
+   "gapSd": 1.59,
+   "guardReason": "The market disagrees sharply and nothing in the data explains why — more likely a gap in our data than an edge.",
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9437074923135788,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.86,
+   "eligibilityWeight": 0.932,
+   "propEligible": false,
+   "interval50": [
+    19.01,
+    41.94
+   ],
+   "interval80": [
+    8.69,
+    52.26
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873107|4431492|recYds",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 1,
+   "projection": 30.47,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.44,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9243741006361571,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.86,
+   "eligibilityWeight": 0.932,
+   "propEligible": false,
+   "interval50": [
+    17.98,
+    41.44
+   ],
+   "interval80": [
+    6.5,
+    61.72
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|rec|usage-efficiency-v1.4": {
+   "prop": "401873107|4431492|rec",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 0.98,
+   "projection": 2.08,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.02,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8472901828859909,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|rec|yardage-scale-v2": {
+   "prop": "401873107|4431492|rec",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 0.98,
+   "projection": 2.08,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.02,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8472901828859909,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873107|4431492|rec",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 0.98,
+   "projection": 2.08,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.95,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8559355101706498,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873107|4431492|rec",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 0.98,
+   "projection": 2.08,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.02,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8472901828859909,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
+  },
+  "401873107|4431492|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873107|4431492|rec",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 13
+   },
+   "team": "PIT",
+   "opp": "HOU",
+   "opponentFactor": 0.98,
+   "projection": 2.08,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.02,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8472901828859909,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "4abaab7",
+   "at": 1796500609429,
+   "kickoff": 1796606400000,
+   "overrides": []
   }
  },
  "checks": [
@@ -156398,6 +158241,13 @@
    1796451690796,
    687,
    207,
+   21,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1796500609429,
+   694,
+   37,
    21,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
