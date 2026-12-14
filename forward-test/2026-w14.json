@@ -178665,6 +178665,318 @@
    "at": 1797163036665,
    "kickoff": 1797197100000,
    "overrides": []
+  },
+  "401873123|4882093|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873123|4882093|rushYds",
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 14
+   },
+   "team": "JAX",
+   "opp": "PIT",
+   "opponentFactor": 0.97,
+   "projection": 60.13,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.91,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8010541490704693,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.37,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    52.37,
+    64.7
+   ],
+   "interval80": [
+    40.21,
+    83.85
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "c9d57d8",
+   "at": 1797219329875,
+   "kickoff": 1797297300000,
+   "overrides": []
+  },
+  "401873123|4882093|rushYds|yardage-scale-v2": {
+   "prop": "401873123|4882093|rushYds",
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 14
+   },
+   "team": "JAX",
+   "opp": "PIT",
+   "opponentFactor": 0.97,
+   "projection": 60.13,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.08,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5314569797277338,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.37,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    32.69,
+    79.01
+   ],
+   "interval80": [
+    19.13,
+    109.6
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "c9d57d8",
+   "at": 1797219329875,
+   "kickoff": 1797297300000,
+   "overrides": []
+  },
+  "401873123|4882093|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873123|4882093|rushYds",
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 14
+   },
+   "team": "JAX",
+   "opp": "PIT",
+   "opponentFactor": 0.97,
+   "projection": 60.13,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.91,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8010541490704693,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.37,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    52.37,
+    64.7
+   ],
+   "interval80": [
+    40.21,
+    83.85
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "c9d57d8",
+   "at": 1797219329875,
+   "kickoff": 1797297300000,
+   "overrides": []
+  },
+  "401873123|4882093|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873123|4882093|rushYds",
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 14
+   },
+   "team": "JAX",
+   "opp": "PIT",
+   "opponentFactor": 0.97,
+   "projection": 60.13,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.93,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8244569093067178,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.37,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    52.44,
+    67.82
+   ],
+   "interval80": [
+    45.52,
+    74.74
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "c9d57d8",
+   "at": 1797219329875,
+   "kickoff": 1797297300000,
+   "overrides": []
+  },
+  "401873123|4882093|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873123|4882093|rushYds",
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 14
+   },
+   "team": "JAX",
+   "opp": "PIT",
+   "opponentFactor": 0.97,
+   "projection": 60.13,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.85,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8010541490704693,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.37,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    52.37,
+    64.7
+   ],
+   "interval80": [
+    40.21,
+    83.85
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "c9d57d8",
+   "at": 1797219329875,
+   "kickoff": 1797297300000,
+   "overrides": []
+  },
+  "401873123|4882093|rushYds|pool-share-v2": {
+   "prop": "401873123|4882093|rushYds",
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 14
+   },
+   "team": "JAX",
+   "opp": "PIT",
+   "opponentFactor": 0.97,
+   "projection": 45.33,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.65,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.25660779483748586,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.37,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    37.56,
+    49.9
+   ],
+   "interval80": [
+    25.41,
+    69.05
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "c9d57d8",
+   "at": 1797219329875,
+   "kickoff": 1797297300000,
+   "overrides": []
   }
  },
  "checks": [
@@ -178792,6 +179104,13 @@
    768,
    136,
    11,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1797219329875,
+   769,
+   6,
+   2,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
  ],
