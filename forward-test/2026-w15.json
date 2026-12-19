@@ -180975,6 +180975,286 @@
    "at": 1797698206666,
    "kickoff": 1797789600000,
    "overrides": []
+  },
+  "401873127|4241474|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873127|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ATL",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 32.41,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.05,
+   "guardReason": "2 carries last game, 10.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "2 carries last game, 10.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8514659071468024,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 7.71,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.65,
+    36.98
+   ],
+   "interval80": [
+    12.5,
+    56.13
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797713758602,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873127|4241474|rushYds|yardage-scale-v2": {
+   "prop": "401873127|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ATL",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 32.41,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.38,
+   "guardReason": "2 carries last game, 10.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "2 carries last game, 10.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6482958394289373,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 7.71,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    13.02,
+    45.75
+   ],
+   "interval80": [
+    3.44,
+    67.37
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797713758602,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873127|4241474|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873127|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ATL",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 32.41,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.05,
+   "guardReason": "2 carries last game, 10.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "2 carries last game, 10.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8514659071468024,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 7.71,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.65,
+    36.98
+   ],
+   "interval80": [
+    12.5,
+    56.13
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797713758602,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873127|4241474|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873127|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ATL",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 32.41,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.31,
+   "guardReason": "2 carries last game, 10.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "2 carries last game, 10.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.904562311972388,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 7.71,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.72,
+    40.1
+   ],
+   "interval80": [
+    17.8,
+    47.02
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797713758602,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873127|4241474|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873127|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ATL",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 32.41,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.04,
+   "guardReason": "2 carries last game, 10.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "2 carries last game, 10.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8514659071468024,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 7.71,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.65,
+    36.98
+   ],
+   "interval80": [
+    12.5,
+    56.13
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797713758602,
+   "kickoff": 1797789600000,
+   "overrides": []
   }
  },
  "checks": [
@@ -181157,6 +181437,13 @@
    1797698206666,
    776,
    10,
+   8,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1797713758602,
+   777,
+   5,
    8,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
