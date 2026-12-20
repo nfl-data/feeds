@@ -181255,6 +181255,2429 @@
    "at": 1797713758602,
    "kickoff": 1797789600000,
    "overrides": []
+  },
+  "401873128|4038441|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873128|4038441|rushYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 16.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 0.98,
+   "projection": 29.39,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.99,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8331109085436604,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.76,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    21.63,
+    33.96
+   ],
+   "interval80": [
+    9.48,
+    53.11
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushYds|yardage-scale-v2": {
+   "prop": "401873128|4038441|rushYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 16.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 0.98,
+   "projection": 29.39,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.45,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6745770849506187,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.76,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    13.95,
+    40.02
+   ],
+   "interval80": [
+    6.32,
+    57.23
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873128|4038441|rushYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 16.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 0.98,
+   "projection": 29.39,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.99,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8331109085436604,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.76,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    21.63,
+    33.96
+   ],
+   "interval80": [
+    9.48,
+    53.11
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873128|4038441|rushYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 16.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 0.98,
+   "projection": 29.39,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.13,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8709346313821309,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.76,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    21.7,
+    37.08
+   ],
+   "interval80": [
+    14.78,
+    44
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873128|4038441|rushYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 16.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 0.98,
+   "projection": 29.39,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.97,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8331109085436604,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.76,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    21.63,
+    33.96
+   ],
+   "interval80": [
+    9.48,
+    53.11
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushYds|pool-share-v2": {
+   "prop": "401873128|4038441|rushYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 16.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 0.98,
+   "projection": 29.73,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8367256331775423,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.76,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    21.97,
+    34.3
+   ],
+   "interval80": [
+    9.82,
+    53.46
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873128|4038441|rushRecYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 38.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 1,
+   "projection": 59.55,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.11,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushRecYds|yardage-scale-v2": {
+   "prop": "401873128|4038441|rushRecYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 38.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 1,
+   "projection": 59.55,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.11,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873128|4038441|rushRecYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 38.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 1,
+   "projection": 59.55,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.11,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873128|4038441|rushRecYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 38.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 1,
+   "projection": 59.55,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.11,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873128|4038441|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873128|4038441|rushRecYds",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 38.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "BAL",
+   "opp": "PIT",
+   "opponentFactor": 1,
+   "projection": 59.55,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.11,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873135|4373626|car|usage-efficiency-v1.4": {
+   "prop": "401873135|4373626|car",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "car",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 15.22,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.09,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.46428753304872084,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.22,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|car|yardage-scale-v2": {
+   "prop": "401873135|4373626|car",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "car",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 15.22,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.09,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.46428753304872084,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.22,
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|car|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4373626|car",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "car",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 15.22,
+   "typicalError": 1.9,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.61,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6884940665852259,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.22,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|car|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4373626|car",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "car",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 15.22,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.09,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.46428753304872084,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.22,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|car|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4373626|car",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "car",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 15.22,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.09,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.46428753304872084,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 15.22,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|car|pool-share-v2": {
+   "prop": "401873135|4373626|car",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "car",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 13.15,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.34,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.36564395090363266,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 13.15,
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|car|usage-efficiency-v1.4": {
+   "prop": "401873135|4427728|car",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "car",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 6.62,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3537859769742331,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.62,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|car|yardage-scale-v2": {
+   "prop": "401873135|4427728|car",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "car",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 6.62,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3537859769742331,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.62,
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|car|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4427728|car",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "car",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 6.62,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.69,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.24492844985385265,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.62,
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|car|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4427728|car",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "car",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 6.62,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3537859769742331,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.62,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|car|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4427728|car",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "car",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 6.62,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3537859769742331,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.62,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|car|pool-share-v2": {
+   "prop": "401873135|4427728|car",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "car",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 7.37,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.2,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.41915174874074024,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 7.37,
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873135|4373626|rushYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 54.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 64.59,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.89,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7909018497846948,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 14.79,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    56.83,
+    69.16
+   ],
+   "interval80": [
+    44.67,
+    88.31
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushYds|yardage-scale-v2": {
+   "prop": "401873135|4373626|rushYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 54.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 64.59,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.07,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5283253966536907,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 14.79,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    37.69,
+    83.1
+   ],
+   "interval80": [
+    24.4,
+    113.09
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4373626|rushYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 54.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 64.59,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.89,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7909018497846948,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 14.79,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    56.83,
+    69.16
+   ],
+   "interval80": [
+    44.67,
+    88.31
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4373626|rushYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 54.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 64.59,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.88,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8119131269369534,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 14.79,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    56.9,
+    72.28
+   ],
+   "interval80": [
+    49.98,
+    79.2
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4373626|rushYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 54.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 64.59,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.81,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7909018497846948,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 14.79,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    56.83,
+    69.16
+   ],
+   "interval80": [
+    44.67,
+    88.31
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushYds|pool-share-v2": {
+   "prop": "401873135|4373626|rushYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 54.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 55.8,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.5,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5518563629932389,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 14.79,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    48.03,
+    60.37
+   ],
+   "interval80": [
+    35.88,
+    79.52
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873135|4427728|rushYds",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 31.45,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.59,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6324024772358592,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    23.68,
+    36.02
+   ],
+   "interval80": [
+    11.53,
+    55.17
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|rushYds|yardage-scale-v2": {
+   "prop": "401873135|4427728|rushYds",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 31.45,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.09,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4627679862697959,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    13.67,
+    43.68
+   ],
+   "interval80": [
+    4.89,
+    63.49
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4427728|rushYds",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 31.45,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.59,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6324024772358592,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    23.68,
+    36.02
+   ],
+   "interval80": [
+    11.53,
+    55.17
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4427728|rushYds",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 31.45,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.26,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.602014382839769,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    23.76,
+    39.14
+   ],
+   "interval80": [
+    16.84,
+    46.06
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4427728|rushYds",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 31.45,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.34,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6324024772358592,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    23.68,
+    36.02
+   ],
+   "interval80": [
+    11.53,
+    55.17
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4427728|rushYds|pool-share-v2": {
+   "prop": "401873135|4427728|rushYds",
+   "player": "Bam Knight",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.03,
+   "projection": 35.01,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.78,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.72187232698887,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    27.25,
+    39.58
+   ],
+   "interval80": [
+    15.09,
+    58.73
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|recYds|usage-efficiency-v1.4": {
+   "prop": "401873135|4373626|recYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.99,
+   "projection": 11.3,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.36,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5059800136450975,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.87,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.2,
+    22.26
+   ],
+   "interval80": [
+    -12.67,
+    42.54
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|recYds|yardage-scale-v2": {
+   "prop": "401873135|4373626|recYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.99,
+   "projection": 11.3,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.36,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5059800136450975,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.87,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.2,
+    22.26
+   ],
+   "interval80": [
+    -12.67,
+    42.54
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4373626|recYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.99,
+   "projection": 11.3,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.36,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5059800136450975,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.87,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.2,
+    22.26
+   ],
+   "interval80": [
+    -12.67,
+    42.54
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4373626|recYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.99,
+   "projection": 11.3,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.16,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5653540698698614,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.87,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -0.17,
+    22.76
+   ],
+   "interval80": [
+    -10.49,
+    33.08
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4373626|recYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.99,
+   "projection": 11.3,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.01,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5059800136450975,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.87,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.2,
+    22.26
+   ],
+   "interval80": [
+    -12.67,
+    42.54
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rec|usage-efficiency-v1.4": {
+   "prop": "401873135|4373626|rec",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.97,
+   "projection": 1.39,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.26,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39567662392534375,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rec|yardage-scale-v2": {
+   "prop": "401873135|4373626|rec",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.97,
+   "projection": 1.39,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.26,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39567662392534375,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4373626|rec",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.97,
+   "projection": 1.39,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.22,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.41386691741857407,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4373626|rec",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.97,
+   "projection": 1.39,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.26,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39567662392534375,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4373626|rec",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 0.97,
+   "projection": 1.39,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.26,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39567662392534375,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873135|4373626|rushRecYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 68.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 81.16,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushRecYds|yardage-scale-v2": {
+   "prop": "401873135|4373626|rushRecYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 68.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 81.16,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4373626|rushRecYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 68.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 81.16,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4373626|rushRecYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 68.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 81.16,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4373626|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4373626|rushRecYds",
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 68.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 81.16,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "29 carries last game, 11.0 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "29 carries last game, 11.0 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797738768109,
+   "kickoff": 1797800700000,
+   "overrides": []
   }
  },
  "checks": [
@@ -181444,6 +183867,13 @@
    1797713758602,
    777,
    5,
+   8,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1797738768109,
+   786,
+   50,
    8,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
