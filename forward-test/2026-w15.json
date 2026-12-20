@@ -183678,6 +183678,5190 @@
    "at": 1797738768109,
    "kickoff": 1797800700000,
    "overrides": []
+  },
+  "401873133|4685246|car|usage-efficiency-v1.4": {
+   "prop": "401873133|4685246|car",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "car",
+   "line": 11.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 4.6,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.82,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.034679603486021726,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.6,
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|car|yardage-scale-v2": {
+   "prop": "401873133|4685246|car",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "car",
+   "line": 11.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 4.6,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.82,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.034679603486021726,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.6,
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|car|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|4685246|car",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "car",
+   "line": 11.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 4.6,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.74,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.04128238420648911,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.6,
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|car|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|4685246|car",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "car",
+   "line": 11.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 4.6,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.82,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.034679603486021726,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.6,
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|car|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|4685246|car",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "car",
+   "line": 11.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 4.6,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.82,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.034679603486021726,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.6,
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|car|pool-share-v2": {
+   "prop": "401873133|4685246|car",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "car",
+   "line": 11.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 3.67,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.25,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.012382738364869694,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.67,
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|3149687|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873133|3149687|rushYds",
+   "player": "Chris Brooks",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "GB",
+   "opp": "MIA",
+   "opponentFactor": 1.01,
+   "projection": 9.19,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.74,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.705960697630647,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.16,
+   "eligibilityWeight": 0.082,
+   "propEligible": false,
+   "interval50": [
+    1.43,
+    13.76
+   ],
+   "interval80": [
+    -10.72,
+    32.92
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|3149687|rushYds|yardage-scale-v2": {
+   "prop": "401873133|3149687|rushYds",
+   "player": "Chris Brooks",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "GB",
+   "opp": "MIA",
+   "opponentFactor": 1.01,
+   "projection": 9.19,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.52,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6989342936793559,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.16,
+   "eligibilityWeight": 0.082,
+   "propEligible": false,
+   "interval50": [
+    1.16,
+    14.02
+   ],
+   "interval80": [
+    -10.45,
+    32.62
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|3149687|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|3149687|rushYds",
+   "player": "Chris Brooks",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "GB",
+   "opp": "MIA",
+   "opponentFactor": 1.01,
+   "projection": 9.19,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.74,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.705960697630647,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.16,
+   "eligibilityWeight": 0.082,
+   "propEligible": false,
+   "interval50": [
+    1.43,
+    13.76
+   ],
+   "interval80": [
+    -10.72,
+    32.92
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|3149687|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|3149687|rushYds",
+   "player": "Chris Brooks",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "GB",
+   "opp": "MIA",
+   "opponentFactor": 1.01,
+   "projection": 9.19,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.5,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6912510358400048,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.16,
+   "eligibilityWeight": 0.082,
+   "propEligible": false,
+   "interval50": [
+    1.5,
+    16.88
+   ],
+   "interval80": [
+    -5.42,
+    23.8
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|3149687|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|3149687|rushYds",
+   "player": "Chris Brooks",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "GB",
+   "opp": "MIA",
+   "opponentFactor": 1.01,
+   "projection": 9.19,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.54,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.705960697630647,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.16,
+   "eligibilityWeight": 0.082,
+   "propEligible": false,
+   "interval50": [
+    1.43,
+    13.76
+   ],
+   "interval80": [
+    -10.72,
+    32.92
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|3149687|rushYds|pool-share-v2": {
+   "prop": "401873133|3149687|rushYds",
+   "player": "Chris Brooks",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "GB",
+   "opp": "MIA",
+   "opponentFactor": 1.01,
+   "projection": 6.55,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.59,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6371260829583638,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.16,
+   "eligibilityWeight": 0.082,
+   "propEligible": false,
+   "interval50": [
+    -1.21,
+    11.12
+   ],
+   "interval80": [
+    -13.37,
+    30.27
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873133|4682745|rushYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 21.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 15.12,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.78,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.21844607267327787,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    7.35,
+    19.69
+   ],
+   "interval80": [
+    -4.8,
+    38.84
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushYds|yardage-scale-v2": {
+   "prop": "401873133|4682745|rushYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 21.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 15.12,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.46,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3216227084166816,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    -0.45,
+    25.83
+   ],
+   "interval80": [
+    -8.14,
+    43.18
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|4682745|rushYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 21.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 15.12,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.78,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.21844607267327787,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    7.35,
+    19.69
+   ],
+   "interval80": [
+    -4.8,
+    38.84
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|4682745|rushYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 21.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 15.12,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.56,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.2878045413760042,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    7.43,
+    22.81
+   ],
+   "interval80": [
+    0.51,
+    29.73
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|4682745|rushYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 21.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 15.12,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.78,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.21844607267327787,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    7.35,
+    19.69
+   ],
+   "interval80": [
+    -4.8,
+    38.84
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushYds|pool-share-v2": {
+   "prop": "401873133|4682745|rushYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 21.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 12.7,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.86,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.19575180752437715,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    4.94,
+    17.27
+   ],
+   "interval80": [
+    -7.21,
+    36.42
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873133|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 42.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 18.32,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.29,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.09794686136850417,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.55,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    10.56,
+    22.89
+   ],
+   "interval80": [
+    -1.6,
+    42.04
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|rushYds|yardage-scale-v2": {
+   "prop": "401873133|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 42.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 18.32,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.17,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.12198006236505532,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.55,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    3.18,
+    28.73
+   ],
+   "interval80": [
+    -4.29,
+    45.61
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 42.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 18.32,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.29,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.09794686136850417,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.55,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    10.56,
+    22.89
+   ],
+   "interval80": [
+    -1.6,
+    42.04
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 42.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 18.32,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.12,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.016959317952104147,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.55,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    10.63,
+    26.01
+   ],
+   "interval80": [
+    3.71,
+    32.93
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 42.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 18.32,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.29,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.09794686136850417,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.55,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    10.56,
+    22.89
+   ],
+   "interval80": [
+    -1.6,
+    42.04
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4685246|rushYds|pool-share-v2": {
+   "prop": "401873133|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 42.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 14.61,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.38,
+   "guardReason": "15 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "15 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.08393886193151001,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.55,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    6.85,
+    19.18
+   ],
+   "interval80": [
+    -5.3,
+    38.34
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|recYds|usage-efficiency-v1.4": {
+   "prop": "401873133|4249417|recYds",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 0.99,
+   "projection": 19.66,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.72,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7435804161209951,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.5,
+   "eligibilityWeight": 0.25,
+   "propEligible": false,
+   "interval50": [
+    7.16,
+    30.62
+   ],
+   "interval80": [
+    -4.31,
+    50.9
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|recYds|yardage-scale-v2": {
+   "prop": "401873133|4249417|recYds",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 0.99,
+   "projection": 19.66,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.64,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.738895450710146,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.5,
+   "eligibilityWeight": 0.25,
+   "propEligible": false,
+   "interval50": [
+    7,
+    30.72
+   ],
+   "interval80": [
+    -3.32,
+    49.31
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|4249417|recYds",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 0.99,
+   "projection": 19.66,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.72,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7435804161209951,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.5,
+   "eligibilityWeight": 0.25,
+   "propEligible": false,
+   "interval50": [
+    7.16,
+    30.62
+   ],
+   "interval80": [
+    -4.31,
+    50.9
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|4249417|recYds",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 0.99,
+   "projection": 19.66,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.72,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7627262230793358,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.5,
+   "eligibilityWeight": 0.25,
+   "propEligible": false,
+   "interval50": [
+    8.19,
+    31.12
+   ],
+   "interval80": [
+    -2.13,
+    41.44
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|4249417|recYds",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 0.99,
+   "projection": 19.66,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.65,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7435804161209951,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.5,
+   "eligibilityWeight": 0.25,
+   "propEligible": false,
+   "interval50": [
+    7.16,
+    30.62
+   ],
+   "interval80": [
+    -4.31,
+    50.9
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|recYds|usage-efficiency-v1.4": {
+   "prop": "401873133|4682745|recYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 9.8,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.46,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5808562968848268,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.69,
+    20.77
+   ],
+   "interval80": [
+    -14.17,
+    41.05
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|recYds|yardage-scale-v2": {
+   "prop": "401873133|4682745|recYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 9.8,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.46,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5808562968848268,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.69,
+    20.77
+   ],
+   "interval80": [
+    -14.17,
+    41.05
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|4682745|recYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 9.8,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.46,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5808562968848268,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.69,
+    20.77
+   ],
+   "interval80": [
+    -14.17,
+    41.05
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|4682745|recYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 9.8,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.31,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6225006114335063,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.66,
+    21.27
+   ],
+   "interval80": [
+    -11.98,
+    31.59
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|4682745|recYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 9.8,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.2,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5808562968848268,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.69,
+    20.77
+   ],
+   "interval80": [
+    -14.17,
+    41.05
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|rec|usage-efficiency-v1.4": {
+   "prop": "401873133|4249417|rec",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 1.36,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.58,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7187557660785924,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|rec|yardage-scale-v2": {
+   "prop": "401873133|4249417|rec",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 1.36,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.58,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7187557660785924,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|4249417|rec",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 1.36,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.63,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7097365779422387,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|4249417|rec",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 1.36,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.58,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7187557660785924,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4249417|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|4249417|rec",
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.01,
+   "projection": 1.36,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.58,
+   "guardReason": "6 targets last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "6 targets last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7187557660785924,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rec|usage-efficiency-v1.4": {
+   "prop": "401873133|4682745|rec",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.02,
+   "projection": 1.27,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.37,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.355949438430502,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rec|yardage-scale-v2": {
+   "prop": "401873133|4682745|rec",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.02,
+   "projection": 1.27,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.37,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.355949438430502,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|4682745|rec",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.02,
+   "projection": 1.27,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.28,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39053381815581856,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|4682745|rec",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.02,
+   "projection": 1.27,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.37,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.355949438430502,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|4682745|rec",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1.02,
+   "projection": 1.27,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.37,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.355949438430502,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873133|4682745|rushRecYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 27.3,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.06,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushRecYds|yardage-scale-v2": {
+   "prop": "401873133|4682745|rushRecYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 27.3,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.06,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873133|4682745|rushRecYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 27.3,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.06,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873133|4682745|rushRecYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 27.3,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.06,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873133|4682745|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873133|4682745|rushRecYds",
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 28.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIA",
+   "opp": "GB",
+   "opponentFactor": 1,
+   "projection": 27.3,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.06,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873131|4685555|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873131|4685555|rushYds",
+   "player": "Nicholas Singleton",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TEN",
+   "opp": "IND",
+   "opponentFactor": 1.01,
+   "projection": 5.41,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.54,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5893504391245385,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.42,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.35,
+    9.98
+   ],
+   "interval80": [
+    -14.5,
+    29.14
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873131|4685555|rushYds|yardage-scale-v2": {
+   "prop": "401873131|4685555|rushYds",
+   "player": "Nicholas Singleton",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TEN",
+   "opp": "IND",
+   "opponentFactor": 1.01,
+   "projection": 5.41,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.54,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5893504391245385,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.42,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.35,
+    9.98
+   ],
+   "interval80": [
+    -14.5,
+    29.14
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873131|4685555|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873131|4685555|rushYds",
+   "player": "Nicholas Singleton",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TEN",
+   "opp": "IND",
+   "opponentFactor": 1.01,
+   "projection": 5.41,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.54,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5893504391245385,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.42,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.35,
+    9.98
+   ],
+   "interval80": [
+    -14.5,
+    29.14
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873131|4685555|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873131|4685555|rushYds",
+   "player": "Nicholas Singleton",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TEN",
+   "opp": "IND",
+   "opponentFactor": 1.01,
+   "projection": 5.41,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.17,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5666162507124421,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.42,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.28,
+    13.1
+   ],
+   "interval80": [
+    -9.2,
+    20.02
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873131|4685555|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873131|4685555|rushYds",
+   "player": "Nicholas Singleton",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TEN",
+   "opp": "IND",
+   "opponentFactor": 1.01,
+   "projection": 5.41,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.23,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5893504391245385,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.42,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -2.35,
+    9.98
+   ],
+   "interval80": [
+    -14.5,
+    29.14
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873131|4685555|rushYds|pool-share-v2": {
+   "prop": "401873131|4685555|rushYds",
+   "player": "Nicholas Singleton",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TEN",
+   "opp": "IND",
+   "opponentFactor": 1.01,
+   "projection": 6.21,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.58,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6244104120823228,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.42,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.55,
+    10.78
+   ],
+   "interval80": [
+    -13.7,
+    29.93
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|recYds|usage-efficiency-v1.4": {
+   "prop": "401873134|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.98,
+   "projection": 0,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.54,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.29405080213903745,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.18,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -12.49,
+    10.97
+   ],
+   "interval80": [
+    -23.97,
+    31.25
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|recYds|yardage-scale-v2": {
+   "prop": "401873134|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.98,
+   "projection": 0,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.54,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.29405080213903745,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.18,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -12.49,
+    10.97
+   ],
+   "interval80": [
+    -23.97,
+    31.25
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873134|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.98,
+   "projection": 0,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.54,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.29405080213903745,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.18,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -12.49,
+    10.97
+   ],
+   "interval80": [
+    -23.97,
+    31.25
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873134|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.98,
+   "projection": 0,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.44,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3295426529430394,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.18,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -11.47,
+    11.47
+   ],
+   "interval80": [
+    -21.79,
+    21.79
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873134|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.98,
+   "projection": 0,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.54,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.29405080213903745,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.18,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -12.49,
+    10.97
+   ],
+   "interval80": [
+    -23.97,
+    31.25
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rec|usage-efficiency-v1.4": {
+   "prop": "401873134|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.97,
+   "projection": 0.16,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.26,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.011879038041733292,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rec|yardage-scale-v2": {
+   "prop": "401873134|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.97,
+   "projection": 0.16,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.26,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.011879038041733292,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873134|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.97,
+   "projection": 0.16,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.84,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.20050098940843541,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873134|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.97,
+   "projection": 0.16,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.26,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.011879038041733292,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873134|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 0.97,
+   "projection": 0.16,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.26,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.011879038041733292,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873134|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 1,
+   "projection": 13.86,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 3.51,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rushRecYds|yardage-scale-v2": {
+   "prop": "401873134|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 1,
+   "projection": 13.86,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 3.51,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873134|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 1,
+   "projection": 13.86,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 3.51,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873134|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 1,
+   "projection": 13.86,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 3.51,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873134|4430871|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873134|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "TB",
+   "opp": "NO",
+   "opponentFactor": 1,
+   "projection": 13.86,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 3.51,
+   "guardReason": "Bucky Irving is Out — he was seeing 20.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bucky Irving is Out — he was seeing 20.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797789600000,
+   "overrides": []
+  },
+  "401873135|4426844|recYds|usage-efficiency-v1.4": {
+   "prop": "401873135|4426844|recYds",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 13.14,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.43,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5587281074322088,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    0.65,
+    24.11
+   ],
+   "interval80": [
+    -10.83,
+    44.39
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|recYds|yardage-scale-v2": {
+   "prop": "401873135|4426844|recYds",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 13.14,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.43,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5587281074322088,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    0.65,
+    24.11
+   ],
+   "interval80": [
+    -10.83,
+    44.39
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4426844|recYds",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 13.14,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.43,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5587281074322088,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    0.65,
+    24.11
+   ],
+   "interval80": [
+    -10.83,
+    44.39
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4426844|recYds",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 13.14,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6075531342597243,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    1.67,
+    24.61
+   ],
+   "interval80": [
+    -8.65,
+    34.93
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4426844|recYds",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1,
+   "projection": 13.14,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.15,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5587281074322088,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    0.65,
+    24.11
+   ],
+   "interval80": [
+    -10.83,
+    44.39
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|rec|usage-efficiency-v1.4": {
+   "prop": "401873135|4426844|rec",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.01,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.32,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3763039283771421,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|rec|yardage-scale-v2": {
+   "prop": "401873135|4426844|rec",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.01,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.32,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3763039283771421,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873135|4426844|rec",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.01,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.25,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4017582317515286,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873135|4426844|rec",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.01,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.32,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3763039283771421,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873135|4426844|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873135|4426844|rec",
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "ARI",
+   "opp": "NYJ",
+   "opponentFactor": 1.01,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.32,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3763039283771421,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797800700000,
+   "overrides": []
+  },
+  "401873138|4383429|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873138|4383429|rushYds",
+   "player": "Jacob Saylors",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "DET",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 1.26,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.56,
+   "guardReason": "Isiah Pacheco is Out — he was seeing 15.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Isiah Pacheco is Out — he was seeing 15.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.2890819960577147,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.37,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -6.5,
+    5.83
+   ],
+   "interval80": [
+    -18.65,
+    24.98
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4383429|rushYds|yardage-scale-v2": {
+   "prop": "401873138|4383429|rushYds",
+   "player": "Jacob Saylors",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "DET",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 1.26,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.56,
+   "guardReason": "Isiah Pacheco is Out — he was seeing 15.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Isiah Pacheco is Out — he was seeing 15.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.2890819960577147,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.37,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -6.5,
+    5.83
+   ],
+   "interval80": [
+    -18.65,
+    24.98
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4383429|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873138|4383429|rushYds",
+   "player": "Jacob Saylors",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "DET",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 1.26,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.56,
+   "guardReason": "Isiah Pacheco is Out — he was seeing 15.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Isiah Pacheco is Out — he was seeing 15.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.2890819960577147,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.37,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -6.5,
+    5.83
+   ],
+   "interval80": [
+    -18.65,
+    24.98
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4383429|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873138|4383429|rushYds",
+   "player": "Jacob Saylors",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "DET",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 1.26,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.2,
+   "guardReason": "Isiah Pacheco is Out — he was seeing 15.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Isiah Pacheco is Out — he was seeing 15.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.42214222171401583,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.37,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -6.43,
+    8.95
+   ],
+   "interval80": [
+    -13.35,
+    15.87
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4383429|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873138|4383429|rushYds",
+   "player": "Jacob Saylors",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "DET",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 1.26,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.56,
+   "guardReason": "Isiah Pacheco is Out — he was seeing 15.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Isiah Pacheco is Out — he was seeing 15.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.2890819960577147,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.37,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -6.5,
+    5.83
+   ],
+   "interval80": [
+    -18.65,
+    24.98
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4383429|rushYds|pool-share-v2": {
+   "prop": "401873138|4383429|rushYds",
+   "player": "Jacob Saylors",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "DET",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 2.51,
+   "typicalError": 11.4,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.49,
+   "guardReason": "Isiah Pacheco is Out — he was seeing 15.0 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Isiah Pacheco is Out — he was seeing 15.0 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3123781016859306,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.37,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -5.25,
+    7.08
+   ],
+   "interval80": [
+    -17.4,
+    26.24
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|recYds|usage-efficiency-v1.4": {
+   "prop": "401873138|4360569|recYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1.01,
+   "projection": 6.56,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.37,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5138511015198901,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.24,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -5.94,
+    17.52
+   ],
+   "interval80": [
+    -17.41,
+    37.8
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|recYds|yardage-scale-v2": {
+   "prop": "401873138|4360569|recYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1.01,
+   "projection": 6.56,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.37,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5138511015198901,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.24,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -5.94,
+    17.52
+   ],
+   "interval80": [
+    -17.41,
+    37.8
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873138|4360569|recYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1.01,
+   "projection": 6.56,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.37,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5138511015198901,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.24,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -5.94,
+    17.52
+   ],
+   "interval80": [
+    -17.41,
+    37.8
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873138|4360569|recYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1.01,
+   "projection": 6.56,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.18,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5713970080009732,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.24,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -4.91,
+    18.03
+   ],
+   "interval80": [
+    -15.23,
+    28.35
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873138|4360569|recYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1.01,
+   "projection": 6.56,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.03,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5138511015198901,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.24,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -5.94,
+    17.52
+   ],
+   "interval80": [
+    -17.41,
+    37.8
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rec|usage-efficiency-v1.4": {
+   "prop": "401873138|4360569|rec",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 0.98,
+   "projection": 0.62,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.12,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4520322542069496,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rec|yardage-scale-v2": {
+   "prop": "401873138|4360569|rec",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 0.98,
+   "projection": 0.62,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.12,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4520322542069496,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873138|4360569|rec",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 0.98,
+   "projection": 0.62,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.22,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.48860128127543623,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873138|4360569|rec",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 0.98,
+   "projection": 0.62,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.12,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4520322542069496,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873138|4360569|rec",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 0.98,
+   "projection": 0.62,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.12,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4520322542069496,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873138|4360569|rushRecYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1,
+   "projection": 60.17,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.56,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rushRecYds|yardage-scale-v2": {
+   "prop": "401873138|4360569|rushRecYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1,
+   "projection": 60.17,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.56,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873138|4360569|rushRecYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1,
+   "projection": 60.17,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.56,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873138|4360569|rushRecYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1,
+   "projection": 60.17,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.56,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873138|4360569|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873138|4360569|rushRecYds",
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 49.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "MIN",
+   "opp": "DET",
+   "opponentFactor": 1,
+   "projection": 60.17,
+   "typicalError": 19,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.56,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797816000000,
+   "overrides": []
+  },
+  "401873139|4432710|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873139|4432710|rushYds",
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 32.7,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.06,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8548123206150596,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.03,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.93,
+    37.27
+   ],
+   "interval80": [
+    12.78,
+    56.42
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4432710|rushYds|yardage-scale-v2": {
+   "prop": "401873139|4432710|rushYds",
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 32.7,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6480560542727106,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.03,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    12.92,
+    46.31
+   ],
+   "interval80": [
+    3.14,
+    68.36
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4432710|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873139|4432710|rushYds",
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 32.7,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.06,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8548123206150596,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.03,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.93,
+    37.27
+   ],
+   "interval80": [
+    12.78,
+    56.42
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4432710|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873139|4432710|rushYds",
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 32.7,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.33,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9087491941195549,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.03,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    25.01,
+    40.39
+   ],
+   "interval80": [
+    18.09,
+    47.31
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4432710|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873139|4432710|rushYds",
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 17.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 32.7,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.06,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8548123206150596,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.03,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.93,
+    37.27
+   ],
+   "interval80": [
+    12.78,
+    56.42
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797766994237,
+   "kickoff": 1797902100000,
+   "overrides": []
   }
  },
  "checks": [
@@ -183875,6 +189059,13 @@
    786,
    50,
    8,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1797766994237,
+   807,
+   106,
+   9,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
  ],
