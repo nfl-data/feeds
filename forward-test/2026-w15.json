@@ -193227,6 +193227,318 @@
    "at": 1797798769292,
    "kickoff": 1797801900000,
    "overrides": []
+  },
+  "401873139|4431431|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873139|4431431|rushYds",
+   "player": "Corey Kiner",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 18.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 25.32,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.79,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.729193013680724,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    17.55,
+    29.89
+   ],
+   "interval80": [
+    5.4,
+    49.04
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "6e60b45",
+   "at": 1797898040173,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4431431|rushYds|yardage-scale-v2": {
+   "prop": "401873139|4431431|rushYds",
+   "player": "Corey Kiner",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 18.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 25.32,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.08,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5306978637530527,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    7.57,
+    37.52
+   ],
+   "interval80": [
+    -1.19,
+    57.3
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797898040173,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4431431|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873139|4431431|rushYds",
+   "player": "Corey Kiner",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 18.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 25.32,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.79,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.729193013680724,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    17.55,
+    29.89
+   ],
+   "interval80": [
+    5.4,
+    49.04
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797898040173,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4431431|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873139|4431431|rushYds",
+   "player": "Corey Kiner",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 18.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 25.32,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.6,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7250848017086237,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    17.63,
+    33.01
+   ],
+   "interval80": [
+    10.71,
+    39.93
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797898040173,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4431431|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873139|4431431|rushYds",
+   "player": "Corey Kiner",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 18.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 25.32,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.61,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.729193013680724,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    17.55,
+    29.89
+   ],
+   "interval80": [
+    5.4,
+    49.04
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797898040173,
+   "kickoff": 1797902100000,
+   "overrides": []
+  },
+  "401873139|4431431|rushYds|pool-share-v2": {
+   "prop": "401873139|4431431|rushYds",
+   "player": "Corey Kiner",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 18.5,
+   "asOf": {
+    "season": 2026,
+    "week": 15
+   },
+   "team": "NE",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 27,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.85,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7633933748544254,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 6.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    19.23,
+    31.57
+   ],
+   "interval80": [
+    7.08,
+    50.72
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "6e60b45",
+   "at": 1797898040173,
+   "kickoff": 1797902100000,
+   "overrides": []
   }
  },
  "checks": [
@@ -193514,6 +193826,13 @@
    1797863162776,
    826,
    0,
+   0,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1797898040173,
+   827,
+   6,
    0,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
