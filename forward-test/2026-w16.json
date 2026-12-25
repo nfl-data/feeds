@@ -169199,6 +169199,2442 @@
    "at": 1798204222078,
    "kickoff": 1798420800000,
    "overrides": []
+  },
+  "401873143|12483|car|usage-efficiency-v1.4": {
+   "prop": "401873143|12483|car",
+   "player": "Matthew Stafford",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LAR",
+   "opp": "SEA",
+   "opponentFactor": 0.98,
+   "projection": 1.59,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.15,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4394232850260593,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.59,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|12483|car|yardage-scale-v2": {
+   "prop": "401873143|12483|car",
+   "player": "Matthew Stafford",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LAR",
+   "opp": "SEA",
+   "opponentFactor": 0.98,
+   "projection": 1.59,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.15,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4394232850260593,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.59,
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|12483|car|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873143|12483|car",
+   "player": "Matthew Stafford",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LAR",
+   "opp": "SEA",
+   "opponentFactor": 0.98,
+   "projection": 1.59,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.42718828586419366,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.59,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|12483|car|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873143|12483|car",
+   "player": "Matthew Stafford",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LAR",
+   "opp": "SEA",
+   "opponentFactor": 0.98,
+   "projection": 1.59,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.15,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4394232850260593,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.59,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|12483|car|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873143|12483|car",
+   "player": "Matthew Stafford",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LAR",
+   "opp": "SEA",
+   "opponentFactor": 0.98,
+   "projection": 1.59,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.15,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4394232850260593,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.59,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3912547|car|usage-efficiency-v1.4": {
+   "prop": "401873143|3912547|car",
+   "player": "Sam Darnold",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.99,
+   "projection": 1.28,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3505043621894859,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.28,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3912547|car|yardage-scale-v2": {
+   "prop": "401873143|3912547|car",
+   "player": "Sam Darnold",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.99,
+   "projection": 1.28,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3505043621894859,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.28,
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3912547|car|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873143|3912547|car",
+   "player": "Sam Darnold",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.99,
+   "projection": 1.28,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.42,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.33795428903057667,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.28,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3912547|car|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873143|3912547|car",
+   "player": "Sam Darnold",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.99,
+   "projection": 1.28,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3505043621894859,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.28,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3912547|car|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873143|3912547|car",
+   "player": "Sam Darnold",
+   "pos": "QB",
+   "stat": "car",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.99,
+   "projection": 1.28,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3505043621894859,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.28,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873143|3116385|rushYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 23.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.98,
+   "projection": 54.77,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.45,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9555966489663709,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 13.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    47.01,
+    59.34
+   ],
+   "interval80": [
+    34.86,
+    78.5
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushYds|yardage-scale-v2": {
+   "prop": "401873143|3116385|rushYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 23.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.98,
+   "projection": 54.77,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.93,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8228539690601766,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 13.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    28.77,
+    72.66
+   ],
+   "interval80": [
+    15.93,
+    101.64
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873143|3116385|rushYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 23.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.98,
+   "projection": 54.77,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.45,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9555966489663709,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 13.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    47.01,
+    59.34
+   ],
+   "interval80": [
+    34.86,
+    78.5
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873143|3116385|rushYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 23.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.98,
+   "projection": 54.77,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.74,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9969582192131599,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 13.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    47.08,
+    62.46
+   ],
+   "interval80": [
+    40.16,
+    69.38
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873143|3116385|rushYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 23.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 0.98,
+   "projection": 54.77,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.7,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9555966489663709,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 13.84,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    47.01,
+    59.34
+   ],
+   "interval80": [
+    34.86,
+    78.5
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|recYds|usage-efficiency-v1.4": {
+   "prop": "401873143|3116385|recYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.04,
+   "projection": 22.5,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.85,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8026083140788365,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.4,
+   "eligibilityWeight": 0.7,
+   "propEligible": false,
+   "interval50": [
+    10,
+    33.46
+   ],
+   "interval80": [
+    -1.47,
+    53.74
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|recYds|yardage-scale-v2": {
+   "prop": "401873143|3116385|recYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.04,
+   "projection": 22.5,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.87,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.806895605465342,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.4,
+   "eligibilityWeight": 0.7,
+   "propEligible": false,
+   "interval50": [
+    9.31,
+    33.94
+   ],
+   "interval80": [
+    0.93,
+    49.75
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873143|3116385|recYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.04,
+   "projection": 22.5,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.85,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8026083140788365,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.4,
+   "eligibilityWeight": 0.7,
+   "propEligible": false,
+   "interval50": [
+    10,
+    33.46
+   ],
+   "interval80": [
+    -1.47,
+    53.74
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873143|3116385|recYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.04,
+   "projection": 22.5,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.94,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8266360324854263,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.4,
+   "eligibilityWeight": 0.7,
+   "propEligible": false,
+   "interval50": [
+    11.03,
+    33.96
+   ],
+   "interval80": [
+    0.71,
+    44.28
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873143|3116385|recYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.04,
+   "projection": 22.5,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.85,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8026083140788365,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 3.4,
+   "eligibilityWeight": 0.7,
+   "propEligible": false,
+   "interval50": [
+    10,
+    33.46
+   ],
+   "interval80": [
+    -1.47,
+    53.74
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rec|usage-efficiency-v1.4": {
+   "prop": "401873143|3116385|rec",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.01,
+   "projection": 2.43,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.42,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.662143479420936,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rec|yardage-scale-v2": {
+   "prop": "401873143|3116385|rec",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.01,
+   "projection": 2.43,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.42,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.662143479420936,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873143|3116385|rec",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.01,
+   "projection": 2.43,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7307749094772101,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873143|3116385|rec",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.01,
+   "projection": 2.43,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.42,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.662143479420936,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873143|3116385|rec",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1.01,
+   "projection": 2.43,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.42,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.662143479420936,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873143|3116385|rushRecYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 34.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.99,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.45,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushRecYds|yardage-scale-v2": {
+   "prop": "401873143|3116385|rushRecYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 34.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.99,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.45,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873143|3116385|rushRecYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 34.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.99,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.45,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873143|3116385|rushRecYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 34.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.99,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.45,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|3116385|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873143|3116385|rushRecYds",
+   "player": "Joe Mixon",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 34.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.99,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.45,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873147|14880|passRushYds|usage-efficiency-v1.4": {
+   "prop": "401873147|14880|passRushYds",
+   "player": "Kirk Cousins",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 249.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "MIN",
+   "opp": "WAS",
+   "opponentFactor": 1,
+   "projection": 271.91,
+   "typicalError": 55,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.41,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|14880|passRushYds|yardage-scale-v2": {
+   "prop": "401873147|14880|passRushYds",
+   "player": "Kirk Cousins",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 249.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "MIN",
+   "opp": "WAS",
+   "opponentFactor": 1,
+   "projection": 271.91,
+   "typicalError": 55,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.41,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|14880|passRushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873147|14880|passRushYds",
+   "player": "Kirk Cousins",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 249.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "MIN",
+   "opp": "WAS",
+   "opponentFactor": 1,
+   "projection": 271.91,
+   "typicalError": 55,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.41,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|14880|passRushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873147|14880|passRushYds",
+   "player": "Kirk Cousins",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 249.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "MIN",
+   "opp": "WAS",
+   "opponentFactor": 1,
+   "projection": 271.91,
+   "typicalError": 55,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.41,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|14880|passRushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873147|14880|passRushYds",
+   "player": "Kirk Cousins",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 249.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "MIN",
+   "opp": "WAS",
+   "opponentFactor": 1,
+   "projection": 271.91,
+   "typicalError": 55,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.41,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|4426348|passRushYds|usage-efficiency-v1.4": {
+   "prop": "401873147|4426348|passRushYds",
+   "player": "Jayden Daniels",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 217.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "WAS",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 202.53,
+   "typicalError": 55,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|4426348|passRushYds|yardage-scale-v2": {
+   "prop": "401873147|4426348|passRushYds",
+   "player": "Jayden Daniels",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 217.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "WAS",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 202.53,
+   "typicalError": 55,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|4426348|passRushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873147|4426348|passRushYds",
+   "player": "Jayden Daniels",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 217.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "WAS",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 202.53,
+   "typicalError": 55,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|4426348|passRushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873147|4426348|passRushYds",
+   "player": "Jayden Daniels",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 217.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "WAS",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 202.53,
+   "typicalError": 55,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873147|4426348|passRushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873147|4426348|passRushYds",
+   "player": "Jayden Daniels",
+   "pos": "QB",
+   "stat": "passRushYds",
+   "line": 217.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "WAS",
+   "opp": "MIN",
+   "opponentFactor": 1,
+   "projection": 202.53,
+   "typicalError": 55,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798333200000,
+   "overrides": []
+  },
+  "401873146|4241474|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873146|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 60.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 0.96,
+   "projection": 32.22,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.39,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.0827078382712898,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.45,
+    36.79
+   ],
+   "interval80": [
+    12.3,
+    55.94
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4241474|rushYds|yardage-scale-v2": {
+   "prop": "401873146|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 60.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 0.96,
+   "projection": 32.22,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.02,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.15294602408936098,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    11.96,
+    46.15
+   ],
+   "interval80": [
+    1.95,
+    68.74
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4241474|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 60.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 0.96,
+   "projection": 32.22,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.39,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.0827078382712898,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.45,
+    36.79
+   ],
+   "interval80": [
+    12.3,
+    55.94
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4241474|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 60.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 0.96,
+   "projection": 32.22,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.48,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.006552388330308689,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.53,
+    39.91
+   ],
+   "interval80": [
+    17.61,
+    46.83
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4241474|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 60.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 0.96,
+   "projection": 32.22,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.39,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.0827078382712898,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    24.45,
+    36.79
+   ],
+   "interval80": [
+    12.3,
+    55.94
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4241474|rushYds|pool-share-v2": {
+   "prop": "401873146|4241474|rushYds",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 60.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 0.96,
+   "projection": 26.81,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.5,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.06692641752291228,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 8.43,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    19.05,
+    31.39
+   ],
+   "interval80": [
+    6.9,
+    50.54
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4870808|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873148|4870808|rushYds",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 35.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ARI",
+   "opp": "NO",
+   "opponentFactor": 1.04,
+   "projection": 48.49,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.99,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8341288486443227,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 12.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    40.72,
+    53.06
+   ],
+   "interval80": [
+    28.57,
+    72.21
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4870808|rushYds|yardage-scale-v2": {
+   "prop": "401873148|4870808|rushYds",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 35.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ARI",
+   "opp": "NO",
+   "opponentFactor": 1.04,
+   "projection": 48.49,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.17,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5685489769550475,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 12.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    23.9,
+    65.41
+   ],
+   "interval80": [
+    11.75,
+    92.82
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4870808|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873148|4870808|rushYds",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 35.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ARI",
+   "opp": "NO",
+   "opponentFactor": 1.04,
+   "projection": 48.49,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.99,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8341288486443227,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 12.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    40.72,
+    53.06
+   ],
+   "interval80": [
+    28.57,
+    72.21
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4870808|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873148|4870808|rushYds",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 35.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ARI",
+   "opp": "NO",
+   "opponentFactor": 1.04,
+   "projection": 48.49,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 1.14,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8727045511951628,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 12.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    40.8,
+    56.18
+   ],
+   "interval80": [
+    33.88,
+    63.1
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4870808|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873148|4870808|rushYds",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 35.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ARI",
+   "opp": "NO",
+   "opponentFactor": 1.04,
+   "projection": 48.49,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.97,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8341288486443227,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 12.41,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    40.72,
+    53.06
+   ],
+   "interval80": [
+    28.57,
+    72.21
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798237869955,
+   "kickoff": 1798394400000,
+   "overrides": []
   }
  },
  "checks": [
@@ -169332,6 +171768,13 @@
    1798204222078,
    739,
    59,
+   19,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1798237869955,
+   749,
+   51,
    19,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
