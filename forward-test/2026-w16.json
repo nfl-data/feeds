@@ -166253,6 +166253,231 @@
    "at": 1798167534588,
    "kickoff": 1798221600000,
    "overrides": []
+  },
+  "401873143|4887558|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873143|4887558|rushRecYds",
+   "player": "Emanuel Wilson",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.18,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.02,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798174372046,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|4887558|rushRecYds|yardage-scale-v2": {
+   "prop": "401873143|4887558|rushRecYds",
+   "player": "Emanuel Wilson",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.18,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.02,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798174372046,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|4887558|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873143|4887558|rushRecYds",
+   "player": "Emanuel Wilson",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.18,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.02,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798174372046,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|4887558|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873143|4887558|rushRecYds",
+   "player": "Emanuel Wilson",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.18,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.02,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798174372046,
+   "kickoff": 1798247700000,
+   "overrides": []
+  },
+  "401873143|4887558|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873143|4887558|rushRecYds",
+   "player": "Emanuel Wilson",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 80.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SEA",
+   "opp": "LAR",
+   "opponentFactor": 1,
+   "projection": 80.18,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.02,
+   "guardReason": "Zach Charbonnet is Out — he was seeing 17.8 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Zach Charbonnet is Out — he was seeing 17.8 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798174372046,
+   "kickoff": 1798247700000,
+   "overrides": []
   }
  },
  "checks": [
@@ -166365,6 +166590,13 @@
    1798167534588,
    725,
    20,
+   17,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1798174372046,
+   726,
+   5,
    17,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
