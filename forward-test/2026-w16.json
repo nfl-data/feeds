@@ -171635,6 +171635,721 @@
    "at": 1798237869955,
    "kickoff": 1798394400000,
    "overrides": []
+  },
+  "401873153|4361741|car|usage-efficiency-v1.4": {
+   "prop": "401873153|4361741|car",
+   "player": "Brock Purdy",
+   "pos": "QB",
+   "stat": "car",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 1.03,
+   "projection": 4.22,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.07,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5259265087443669,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.22,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|4361741|car|yardage-scale-v2": {
+   "prop": "401873153|4361741|car",
+   "player": "Brock Purdy",
+   "pos": "QB",
+   "stat": "car",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 1.03,
+   "projection": 4.22,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.07,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5259265087443669,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.22,
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|4361741|car|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873153|4361741|car",
+   "player": "Brock Purdy",
+   "pos": "QB",
+   "stat": "car",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 1.03,
+   "projection": 4.22,
+   "typicalError": 1.9,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.61,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6870927283330575,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.22,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|4361741|car|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873153|4361741|car",
+   "player": "Brock Purdy",
+   "pos": "QB",
+   "stat": "car",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 1.03,
+   "projection": 4.22,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.07,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5259265087443669,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.22,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|4361741|car|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873153|4361741|car",
+   "player": "Brock Purdy",
+   "pos": "QB",
+   "stat": "car",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 1.03,
+   "projection": 4.22,
+   "typicalError": 1.9,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.07,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5259265087443669,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.22,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|recYds|usage-efficiency-v1.4": {
+   "prop": "401873153|15818|recYds",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 44.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 33.75,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.25233693226049625,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.51,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    21.26,
+    44.72
+   ],
+   "interval80": [
+    9.78,
+    65
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|recYds|yardage-scale-v2": {
+   "prop": "401873153|15818|recYds",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 44.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 33.75,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.45,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.32623403384811256,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.51,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    13.96,
+    50.86
+   ],
+   "interval80": [
+    3.61,
+    71.27
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873153|15818|recYds",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 44.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 33.75,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.25233693226049625,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.51,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    21.26,
+    44.72
+   ],
+   "interval80": [
+    9.78,
+    65
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873153|15818|recYds",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 44.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 33.75,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.63,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.263645396529293,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.51,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    22.29,
+    45.22
+   ],
+   "interval80": [
+    11.97,
+    55.54
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873153|15818|recYds",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 44.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.96,
+   "projection": 33.75,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.67,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.25233693226049625,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 4.51,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    21.26,
+    44.72
+   ],
+   "interval80": [
+    9.78,
+    65
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|rec|usage-efficiency-v1.4": {
+   "prop": "401873153|15818|rec",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.99,
+   "projection": 3.6,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.51,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3036836224242073,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|rec|yardage-scale-v2": {
+   "prop": "401873153|15818|rec",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.99,
+   "projection": 3.6,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.51,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3036836224242073,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873153|15818|rec",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.99,
+   "projection": 3.6,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.65,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.2584781732395769,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873153|15818|rec",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.99,
+   "projection": 3.6,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.51,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3036836224242073,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
+  },
+  "401873153|15818|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873153|15818|rec",
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 4.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "SF",
+   "opp": "KC",
+   "opponentFactor": 0.99,
+   "projection": 3.6,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.51,
+   "guardReason": "Mike Evans is Out — he was seeing 6.0 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Mike Evans is Out — he was seeing 6.0 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.3036836224242073,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798260615313,
+   "kickoff": 1798406700000,
+   "overrides": []
   }
  },
  "checks": [
@@ -171776,6 +172491,13 @@
    749,
    51,
    19,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1798260615313,
+   752,
+   15,
+   17,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
  ],
