@@ -190050,6 +190050,511 @@
    "at": 1798375532553,
    "kickoff": 1798394400000,
    "overrides": []
+  },
+  "401873152|4045305|recYds|usage-efficiency-v1.4": {
+   "prop": "401873152|4045305|recYds",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.97,
+   "projection": 11.28,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.36,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5055076823874879,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.58,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.21,
+    22.25
+   ],
+   "interval80": [
+    -12.69,
+    42.53
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|recYds|yardage-scale-v2": {
+   "prop": "401873152|4045305|recYds",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.97,
+   "projection": 11.28,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.36,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5055076823874879,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.58,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.21,
+    22.25
+   ],
+   "interval80": [
+    -12.69,
+    42.53
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873152|4045305|recYds",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.97,
+   "projection": 11.28,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.36,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5055076823874879,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.58,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.21,
+    22.25
+   ],
+   "interval80": [
+    -12.69,
+    42.53
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873152|4045305|recYds",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.97,
+   "projection": 11.28,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.16,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5649636514961198,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.58,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -0.19,
+    22.75
+   ],
+   "interval80": [
+    -10.51,
+    33.07
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873152|4045305|recYds",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.97,
+   "projection": 11.28,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.01,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5055076823874879,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 1.58,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -1.21,
+    22.25
+   ],
+   "interval80": [
+    -12.69,
+    42.53
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|rec|usage-efficiency-v1.4": {
+   "prop": "401873152|4045305|rec",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.98,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.32,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.37599513765527814,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|rec|yardage-scale-v2": {
+   "prop": "401873152|4045305|rec",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.98,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.32,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.37599513765527814,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873152|4045305|rec",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.98,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.25,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4015437546641887,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873152|4045305|rec",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.98,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.32,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.37599513765527814,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
+  },
+  "401873152|4045305|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873152|4045305|rec",
+   "player": "Ian Thomas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "LV",
+   "opp": "TEN",
+   "opponentFactor": 0.98,
+   "projection": 1.33,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.32,
+   "guardReason": "Michael Mayer is Out — he was seeing 5.3 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Michael Mayer is Out — he was seeing 5.3 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.37599513765527814,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798395812119,
+   "kickoff": 1798405500000,
+   "overrides": []
   }
  },
  "checks": [
@@ -190226,6 +190731,13 @@
    828,
    66,
    19,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1798395812119,
+   830,
+   10,
+   2,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
  ],
