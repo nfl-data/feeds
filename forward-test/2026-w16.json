@@ -186903,6 +186903,3153 @@
    "at": 1798346295353,
    "kickoff": 1798420800000,
    "overrides": []
+  },
+  "401873146|4035886|recYds|usage-efficiency-v1.4": {
+   "prop": "401873146|4035886|recYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.06,
+   "projection": 14.19,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.47,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5903254428181974,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.08,
+   "eligibilityWeight": 0.04,
+   "propEligible": false,
+   "interval50": [
+    1.69,
+    25.15
+   ],
+   "interval80": [
+    -9.78,
+    45.43
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|recYds|yardage-scale-v2": {
+   "prop": "401873146|4035886|recYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.06,
+   "projection": 14.19,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.23,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5921261669765638,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.08,
+   "eligibilityWeight": 0.04,
+   "propEligible": false,
+   "interval50": [
+    1.8,
+    25.05
+   ],
+   "interval80": [
+    -9.43,
+    44.93
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4035886|recYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.06,
+   "projection": 14.19,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.47,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5903254428181974,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.08,
+   "eligibilityWeight": 0.04,
+   "propEligible": false,
+   "interval50": [
+    1.69,
+    25.15
+   ],
+   "interval80": [
+    -9.78,
+    45.43
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4035886|recYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.06,
+   "projection": 14.19,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.33,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6310065988211817,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.08,
+   "eligibilityWeight": 0.04,
+   "propEligible": false,
+   "interval50": [
+    2.72,
+    25.65
+   ],
+   "interval80": [
+    -7.6,
+    35.97
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4035886|recYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 8.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.06,
+   "projection": 14.19,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.23,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5903254428181974,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.08,
+   "eligibilityWeight": 0.04,
+   "propEligible": false,
+   "interval50": [
+    1.69,
+    25.15
+   ],
+   "interval80": [
+    -9.78,
+    45.43
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|recYds|usage-efficiency-v1.4": {
+   "prop": "401873146|4369886|recYds",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.01,
+   "projection": 14.47,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.23,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4086842953727071,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.195,
+   "propEligible": false,
+   "interval50": [
+    1.98,
+    25.44
+   ],
+   "interval80": [
+    -9.5,
+    45.72
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|recYds|yardage-scale-v2": {
+   "prop": "401873146|4369886|recYds",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.01,
+   "projection": 14.47,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.17,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4338979696049029,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.195,
+   "propEligible": false,
+   "interval50": [
+    1.93,
+    25.44
+   ],
+   "interval80": [
+    -8.6,
+    44.33
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4369886|recYds",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.01,
+   "projection": 14.47,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.23,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4086842953727071,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.195,
+   "propEligible": false,
+   "interval50": [
+    1.98,
+    25.44
+   ],
+   "interval80": [
+    -9.5,
+    45.72
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4369886|recYds",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.01,
+   "projection": 14.47,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.49931763830439246,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.195,
+   "propEligible": false,
+   "interval50": [
+    3,
+    25.94
+   ],
+   "interval80": [
+    -7.32,
+    36.26
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4369886|recYds",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "recYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.01,
+   "projection": 14.47,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.23,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4086842953727071,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.195,
+   "propEligible": false,
+   "interval50": [
+    1.98,
+    25.44
+   ],
+   "interval80": [
+    -9.5,
+    45.72
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|recYds|usage-efficiency-v1.4": {
+   "prop": "401873146|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.02,
+   "projection": 2.64,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.28,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39062889190391314,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -9.85,
+    13.61
+   ],
+   "interval80": [
+    -21.33,
+    33.89
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|recYds|yardage-scale-v2": {
+   "prop": "401873146|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.02,
+   "projection": 2.64,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.28,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39062889190391314,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -9.85,
+    13.61
+   ],
+   "interval80": [
+    -21.33,
+    33.89
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.02,
+   "projection": 2.64,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.28,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39062889190391314,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -9.85,
+    13.61
+   ],
+   "interval80": [
+    -21.33,
+    33.89
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.02,
+   "projection": 2.64,
+   "typicalError": 17,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.05,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.47986810997153573,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -8.82,
+    14.11
+   ],
+   "interval80": [
+    -19.15,
+    24.43
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4430871|recYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "recYds",
+   "line": 3.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.02,
+   "projection": 2.64,
+   "typicalError": 17,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.28,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39062889190391314,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 0.55,
+   "eligibilityWeight": 0,
+   "propEligible": false,
+   "interval50": [
+    -9.85,
+    13.61
+   ],
+   "interval80": [
+    -21.33,
+    33.89
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rec|usage-efficiency-v1.4": {
+   "prop": "401873146|4035886|rec",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 1.66,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.05,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4787371128867759,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rec|yardage-scale-v2": {
+   "prop": "401873146|4035886|rec",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 1.66,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.05,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4787371128867759,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4035886|rec",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 1.66,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.25,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5023500725070744,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4035886|rec",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 1.66,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.05,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4787371128867759,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4035886|rec",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 1.66,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.05,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4787371128867759,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|rec|usage-efficiency-v1.4": {
+   "prop": "401873146|4369886|rec",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 0.95,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.69,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.24519278407347156,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|rec|yardage-scale-v2": {
+   "prop": "401873146|4369886|rec",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 0.95,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.69,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.24519278407347156,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4369886|rec",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 0.95,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.46,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.32427322912522727,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4369886|rec",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 0.95,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.69,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.24519278407347156,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4369886|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4369886|rec",
+   "player": "Chris Blair",
+   "pos": "WR",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1.02,
+   "projection": 0.95,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.69,
+   "guardReason": "Drake London is Out — he was seeing 8.5 tgt a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Drake London is Out — he was seeing 8.5 tgt a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.24519278407347156,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rec|usage-efficiency-v1.4": {
+   "prop": "401873146|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.03,
+   "projection": 0.13,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.16,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.12268279272286564,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rec|yardage-scale-v2": {
+   "prop": "401873146|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.03,
+   "projection": 0.13,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.16,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.12268279272286564,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.03,
+   "projection": 0.13,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.36,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.35952405578425983,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.03,
+   "projection": 0.13,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.16,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.12268279272286564,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4430871|rec",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1.03,
+   "projection": 0.13,
+   "typicalError": 1.3,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.16,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.12268279272286564,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873146|4035886|rushRecYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 20.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1,
+   "projection": 17.35,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.17,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rushRecYds|yardage-scale-v2": {
+   "prop": "401873146|4035886|rushRecYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 20.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1,
+   "projection": 17.35,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.17,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4035886|rushRecYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 20.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1,
+   "projection": 17.35,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.17,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4035886|rushRecYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 20.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1,
+   "projection": 17.35,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.17,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4035886|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4035886|rushRecYds",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 20.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "ATL",
+   "opp": "TB",
+   "opponentFactor": 1,
+   "projection": 17.35,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.17,
+   "guardReason": "Bijan Robinson is Out — he was seeing 18.3 car a game",
+   "flags": [
+    "teammate"
+   ],
+   "flagReasons": [
+    "Bijan Robinson is Out — he was seeing 18.3 car a game"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rushRecYds|usage-efficiency-v1.4": {
+   "prop": "401873146|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 83.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1,
+   "projection": 36.02,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.5,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rushRecYds|yardage-scale-v2": {
+   "prop": "401873146|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 83.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1,
+   "projection": 36.02,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.5,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rushRecYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873146|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 83.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1,
+   "projection": 36.02,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.5,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rushRecYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873146|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 83.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1,
+   "projection": 36.02,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.5,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873146|4430871|rushRecYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873146|4430871|rushRecYds",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "stat": "rushRecYds",
+   "line": 83.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "TB",
+   "opp": "ATL",
+   "opponentFactor": 1,
+   "projection": 36.02,
+   "typicalError": 19,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 2.5,
+   "guardReason": "21 carries last game, 1.3 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "21 carries last game, 1.3 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": null,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|recYds|usage-efficiency-v1.4": {
+   "prop": "401873148|4036131|recYds",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 9.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.01,
+   "projection": 14.09,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.43,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5574584686607529,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.197,
+   "propEligible": false,
+   "interval50": [
+    1.59,
+    25.05
+   ],
+   "interval80": [
+    -9.88,
+    45.33
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|recYds|yardage-scale-v2": {
+   "prop": "401873148|4036131|recYds",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 9.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.01,
+   "projection": 14.09,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.15,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5596919070242123,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.197,
+   "propEligible": false,
+   "interval50": [
+    1.76,
+    24.88
+   ],
+   "interval80": [
+    -8.65,
+    43.53
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873148|4036131|recYds",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 9.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.01,
+   "projection": 14.09,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.43,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5574584686607529,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.197,
+   "propEligible": false,
+   "interval50": [
+    1.59,
+    25.05
+   ],
+   "interval80": [
+    -9.88,
+    45.33
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873148|4036131|recYds",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 9.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.01,
+   "projection": 14.09,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6063814689768774,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.197,
+   "propEligible": false,
+   "interval50": [
+    2.62,
+    25.55
+   ],
+   "interval80": [
+    -7.7,
+    35.88
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873148|4036131|recYds",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 9.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.01,
+   "projection": 14.09,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.14,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5574584686607529,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.39,
+   "eligibilityWeight": 0.197,
+   "propEligible": false,
+   "interval50": [
+    1.59,
+    25.05
+   ],
+   "interval80": [
+    -9.88,
+    45.33
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|rec|usage-efficiency-v1.4": {
+   "prop": "401873148|4036131|rec",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.02,
+   "projection": 1.46,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.21,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.41837271626234884,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|rec|yardage-scale-v2": {
+   "prop": "401873148|4036131|rec",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.02,
+   "projection": 1.46,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.21,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.41837271626234884,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873148|4036131|rec",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.02,
+   "projection": 1.46,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.18,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.42697837833215313,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873148|4036131|rec",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.02,
+   "projection": 1.46,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.21,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.41837271626234884,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873148|4036131|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873148|4036131|rec",
+   "player": "Noah Fant",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 1.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "NO",
+   "opp": "ARI",
+   "opponentFactor": 1.02,
+   "projection": 1.46,
+   "typicalError": 1.3,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.21,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.41837271626234884,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4038441|car|usage-efficiency-v1.4": {
+   "prop": "401873149|4038441|car",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "car",
+   "line": 5.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 1,
+   "projection": 5.18,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39394356134537645,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.18,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4038441|car|yardage-scale-v2": {
+   "prop": "401873149|4038441|car",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "car",
+   "line": 5.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 1,
+   "projection": 5.18,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39394356134537645,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.18,
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4038441|car|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873149|4038441|car",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "car",
+   "line": 5.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 1,
+   "projection": 5.18,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.45,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.32672582793799565,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.18,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4038441|car|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873149|4038441|car",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "car",
+   "line": 5.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 1,
+   "projection": 5.18,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39394356134537645,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.18,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4038441|car|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873149|4038441|car",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "car",
+   "line": 5.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 1,
+   "projection": 5.18,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.27,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.39394356134537645,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.18,
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4038441|car|pool-share-v2": {
+   "prop": "401873149|4038441|car",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "stat": "car",
+   "line": 5.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 1,
+   "projection": 5.37,
+   "typicalError": 1.9,
+   "lean": "under",
+   "tone": "lean",
+   "label": "Slight lean under",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.22,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.4144181410226012,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.37,
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|recYds|usage-efficiency-v1.4": {
+   "prop": "401873149|4876132|recYds",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.99,
+   "projection": 15.3,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.55,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6486137054819163,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.11,
+   "eligibilityWeight": 0.055,
+   "propEligible": false,
+   "interval50": [
+    2.8,
+    26.26
+   ],
+   "interval80": [
+    -8.67,
+    46.54
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|recYds|yardage-scale-v2": {
+   "prop": "401873149|4876132|recYds",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.99,
+   "projection": 15.3,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6491338571779368,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.11,
+   "eligibilityWeight": 0.055,
+   "propEligible": false,
+   "interval50": [
+    2.89,
+    26.17
+   ],
+   "interval80": [
+    -8.26,
+    45.95
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|recYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873149|4876132|recYds",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.99,
+   "projection": 15.3,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.55,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6486137054819163,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.11,
+   "eligibilityWeight": 0.055,
+   "propEligible": false,
+   "interval50": [
+    2.8,
+    26.26
+   ],
+   "interval80": [
+    -8.67,
+    46.54
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|recYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873149|4876132|recYds",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.99,
+   "projection": 15.3,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.46,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.676715653127902,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.11,
+   "eligibilityWeight": 0.055,
+   "propEligible": false,
+   "interval50": [
+    3.83,
+    26.76
+   ],
+   "interval80": [
+    -6.49,
+    37.08
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|recYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873149|4876132|recYds",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "recYds",
+   "line": 7.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.99,
+   "projection": 15.3,
+   "typicalError": 17,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.38,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6486137054819163,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 2.11,
+   "eligibilityWeight": 0.055,
+   "propEligible": false,
+   "interval50": [
+    2.8,
+    26.26
+   ],
+   "interval80": [
+    -8.67,
+    46.54
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|rec|usage-efficiency-v1.4": {
+   "prop": "401873149|4876132|rec",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.98,
+   "projection": 1.62,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.76,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7756215192676237,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|rec|yardage-scale-v2": {
+   "prop": "401873149|4876132|rec",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.98,
+   "projection": 1.62,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.76,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7756215192676237,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|rec|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873149|4876132|rec",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.98,
+   "projection": 1.62,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.76,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7684634515130508,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|rec|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873149|4876132|rec",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.98,
+   "projection": 1.62,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.76,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7756215192676237,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
+  },
+  "401873149|4876132|rec|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873149|4876132|rec",
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "stat": "rec",
+   "line": 0.5,
+   "asOf": {
+    "season": 2026,
+    "week": 16
+   },
+   "team": "BAL",
+   "opp": "CLE",
+   "opponentFactor": 0.98,
+   "projection": 1.62,
+   "typicalError": 1.3,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.76,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7756215192676237,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "2fc711e",
+   "at": 1798375532553,
+   "kickoff": 1798394400000,
+   "overrides": []
   }
  },
  "checks": [
@@ -187071,6 +190218,13 @@
    1798346295353,
    815,
    58,
+   19,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1798375532553,
+   828,
+   66,
    19,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
