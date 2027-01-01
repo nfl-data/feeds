@@ -160386,6 +160386,318 @@
    "at": 1798775012965,
    "kickoff": 1798925400000,
    "overrides": []
+  },
+  "401873161|4685246|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873161|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "MIA",
+   "opp": "BUF",
+   "opponentFactor": 1,
+   "projection": 19.52,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.7,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6933095430285536,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.14,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    11.76,
+    24.09
+   ],
+   "interval80": [
+    -0.4,
+    43.24
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "8aac5ee",
+   "at": 1798785322821,
+   "kickoff": 1798999200000,
+   "overrides": []
+  },
+  "401873161|4685246|rushYds|yardage-scale-v2": {
+   "prop": "401873161|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "MIA",
+   "opp": "BUF",
+   "opponentFactor": 1,
+   "projection": 19.52,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "flat",
+   "label": "Too close to call",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.02,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5081926845095056,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.14,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    3.51,
+    30.53
+   ],
+   "interval80": [
+    -4.39,
+    48.37
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798785322821,
+   "kickoff": 1798999200000,
+   "overrides": []
+  },
+  "401873161|4685246|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873161|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "MIA",
+   "opp": "BUF",
+   "opponentFactor": 1,
+   "projection": 19.52,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.7,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6933095430285536,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.14,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    11.76,
+    24.09
+   ],
+   "interval80": [
+    -0.4,
+    43.24
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798785322821,
+   "kickoff": 1798999200000,
+   "overrides": []
+  },
+  "401873161|4685246|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873161|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "MIA",
+   "opp": "BUF",
+   "opponentFactor": 1,
+   "projection": 19.52,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.44,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6701150774727302,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.14,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    11.83,
+    27.21
+   ],
+   "interval80": [
+    4.91,
+    34.13
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798785322821,
+   "kickoff": 1798999200000,
+   "overrides": []
+  },
+  "401873161|4685246|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873161|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "MIA",
+   "opp": "BUF",
+   "opponentFactor": 1,
+   "projection": 19.52,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.51,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.6933095430285536,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.14,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    11.76,
+    24.09
+   ],
+   "interval80": [
+    -0.4,
+    43.24
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798785322821,
+   "kickoff": 1798999200000,
+   "overrides": []
+  },
+  "401873161|4685246|rushYds|pool-share-v2": {
+   "prop": "401873161|4685246|rushYds",
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 14.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "MIA",
+   "opp": "BUF",
+   "opponentFactor": 1,
+   "projection": 16.1,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": false,
+   "abstain": false,
+   "guardCode": null,
+   "gapSd": 0.52,
+   "guardReason": null,
+   "flags": [],
+   "flagReasons": [],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.5733192707002741,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.14,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    8.33,
+    20.67
+   ],
+   "interval80": [
+    -3.82,
+    39.82
+   ],
+   "beyondCalibration": false,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798785322821,
+   "kickoff": 1798999200000,
+   "overrides": []
   }
  },
  "checks": [
@@ -160526,6 +160838,13 @@
    1798782011668,
    696,
    0,
+   12,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1798785322821,
+   697,
+   6,
    12,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
