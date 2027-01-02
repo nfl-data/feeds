@@ -182842,6 +182842,342 @@
    "at": 1798866198235,
    "kickoff": 1799011500000,
    "overrides": []
+  },
+  "401873160|4362619|rushYds|usage-efficiency-v1.4": {
+   "prop": "401873160|4362619|rushYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "JAX",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 22.92,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.08,
+   "guardReason": "1 carries last game, 7.7 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "1 carries last game, 7.7 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8675564034664686,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.62,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    15.16,
+    27.5
+   ],
+   "interval80": [
+    3.01,
+    46.65
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4",
+   "shadow": false,
+   "commit": "8aac5ee",
+   "at": 1798895301327,
+   "kickoff": 1798925400000,
+   "overrides": []
+  },
+  "401873160|4362619|rushYds|yardage-scale-v2": {
+   "prop": "401873160|4362619|rushYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "JAX",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 22.92,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.64,
+   "guardReason": "1 carries last game, 7.7 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "1 carries last game, 7.7 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.7404041776500663,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.62,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    6.24,
+    34.4
+   ],
+   "interval80": [
+    -2,
+    53
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "yardage-scale-v2",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798895301327,
+   "kickoff": 1798925400000,
+   "overrides": []
+  },
+  "401873160|4362619|rushYds|usage-efficiency-v1.4-continuous-counts": {
+   "prop": "401873160|4362619|rushYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "JAX",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 22.92,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.08,
+   "guardReason": "1 carries last game, 7.7 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "1 carries last game, 7.7 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8675564034664686,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.62,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    15.16,
+    27.5
+   ],
+   "interval80": [
+    3.01,
+    46.65
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-continuous-counts",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798895301327,
+   "kickoff": 1798925400000,
+   "overrides": []
+  },
+  "401873160|4362619|rushYds|usage-efficiency-v1.4-normal-yardage": {
+   "prop": "401873160|4362619|rushYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "JAX",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 22.92,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.44,
+   "guardReason": "1 carries last game, 7.7 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "1 carries last game, 7.7 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.9251741680164747,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.62,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    15.24,
+    30.61
+   ],
+   "interval80": [
+    8.31,
+    37.53
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-normal-yardage",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798895301327,
+   "kickoff": 1798925400000,
+   "overrides": []
+  },
+  "401873160|4362619|rushYds|usage-efficiency-v1.4-signed-tail": {
+   "prop": "401873160|4362619|rushYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "JAX",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 22.92,
+   "typicalError": 11.4,
+   "lean": null,
+   "tone": "withheld",
+   "label": "No lean — role change",
+   "capped": false,
+   "abstain": true,
+   "guardCode": "role-change",
+   "gapSd": 1.11,
+   "guardReason": "1 carries last game, 7.7 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "1 carries last game, 7.7 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8675564034664686,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.62,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    15.16,
+    27.5
+   ],
+   "interval80": [
+    3.01,
+    46.65
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "usage-efficiency-v1.4-signed-tail",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798895301327,
+   "kickoff": 1798925400000,
+   "overrides": []
+  },
+  "401873160|4362619|rushYds|pool-share-v2": {
+   "prop": "401873160|4362619|rushYds",
+   "player": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "stat": "rushYds",
+   "line": 6.5,
+   "asOf": {
+    "season": 2026,
+    "week": 17
+   },
+   "team": "JAX",
+   "opp": "WAS",
+   "opponentFactor": 1.03,
+   "projection": 18.08,
+   "typicalError": 11.4,
+   "lean": "over",
+   "tone": "lean",
+   "label": "Slight lean over",
+   "capped": true,
+   "abstain": false,
+   "guardCode": "role-capped",
+   "gapSd": 0.94,
+   "guardReason": "1 carries last game, 7.7 a game before it",
+   "flags": [
+    "usage"
+   ],
+   "flagReasons": [
+    "1 carries last game, 7.7 a game before it"
+   ],
+   "flagsCaptured": [
+    "usage",
+    "teammate"
+   ],
+   "availabilityDegraded": false,
+   "pOver": 0.8143749853079851,
+   "calibrated": true,
+   "displayPolicy": "no-leans-2026-09-22",
+   "volume": 5.62,
+   "eligibilityWeight": 1,
+   "propEligible": true,
+   "interval50": [
+    10.32,
+    22.65
+   ],
+   "interval80": [
+    -1.84,
+    41.8
+   ],
+   "beyondCalibration": true,
+   "modelVersion": "pool-share-v2",
+   "shadow": true,
+   "commit": "8aac5ee",
+   "at": 1798895301327,
+   "kickoff": 1798925400000,
+   "overrides": []
   }
  },
  "checks": [
@@ -183010,6 +183346,13 @@
    1798866198235,
    791,
    16,
+   14,
+   "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
+  ],
+  [
+   1798895301327,
+   792,
+   6,
    14,
    "usage-efficiency-v1.4+yardage-scale-v2+usage-efficiency-v1.4-continuous-counts+usage-efficiency-v1.4-normal-yardage+usage-efficiency-v1.4-signed-tail+pool-share-v2"
   ]
